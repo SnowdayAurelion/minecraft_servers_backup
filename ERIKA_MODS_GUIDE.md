@@ -52,7 +52,16 @@ All **10** mods below have `"environment": "*"` (required on **both server and c
 ---
 
 ## 3. Client-Side Optional Mods
-- **Client-side-only mods (optional):** Performance, shader, or recipe/UI Fabric mods for **MC `26.2`** (such as Sodium, Iris, Mod Menu, or JEI) can be added on the player's client without modifying the server, as long as they target Fabric `26.2` and Java `25`.
+- **Client-side-only mods (do NOT install on server):** Performance, shader, lighting, or UI Fabric mods for **MC `26.2`** can be added on the player's client without modifying `Erika/mods/`, as long as they target Fabric `26.2` and Java `25`.
+
+| Mod Name | Mod ID | Exact Version | Filename | Size | Requirements & Notes |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **LambDynamicLights** | `lambdynlights` | `4.12.5+26.2` | `lambdynamiclights-4.12.5+26.2.jar` | `1.3 MB` | `"environment": "client"` only. Requires `fabricloader >= 0.19.5`, `minecraft ~26.2-`, `java >= 25`, and `fabric-api 0.161.1+26.2`. Bundles `lambdynlights_api`, `pridelib`, `spruceui`, and `yumi_mc_core`. Recommends `modmenu >= 20.0.4`; conflicts with `optifabric`, `sodiumdynamiclights`, `ryoamiclights`. |
+
+**SHA-256 (client-only):**
+```text
+ce3b66a968e1afc87067467c84b2433a89aa5a0ba71ee373e5665cb18082b9e2  lambdynamiclights-4.12.5+26.2.jar
+```
 
 ---
 
