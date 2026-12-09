@@ -10,8 +10,8 @@ tmux send-keys -t erika "cd '$SCRIPT_DIR/Erika' && java -Xms2G -Xmx3G -jar fabri
 
 # --- START SERVER: MAIN MODDED FOREVER ---
 # Creating a session named 'forever'
-tmux new-session -d -s forever
-tmux send-keys -t forever "cd '$SCRIPT_DIR/Main modded forever' && java -Xms3G -Xmx4G -jar fabric-server-mc.26.1.2-loader.0.19.2-launcher.1.1.1.jar nogui" C-m
+# tmux new-session -d -s forever
+# tmux send-keys -t forever "cd '$SCRIPT_DIR/Main modded forever' && java -Xms3G -Xmx4G -jar fabric-server-mc.26.1.2-loader.0.19.2-launcher.1.1.1.jar nogui" C-m
 
 # --- START TUNNEL: PLAYIT.GG ---
 # Creating a session named 'playit'
